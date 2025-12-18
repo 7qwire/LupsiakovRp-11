@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>О / Е / Ё после шипящих</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">Ж</div>
+      <div class="brand-text">
+        <div class="title">О / Е / Ё после шипящих</div>
+        <div class="subtitle">Понятно с первого раза — через алгоритм</div>
+      </div>
+    </div>
+
+    <nav class="tabs" aria-label="Навигация">
+      <button class="tab is-active" data-tab="learn" type="button">Учимся</button>
+      <button class="tab" data-tab="algo" type="button">Алгоритм</button>
+      <button class="tab" data-tab="examples" type="button">Примеры</button>
+      <button class="tab" data-tab="memo" type="button">Запомнить</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Учимся -->
+    <section class="panel is-active" id="tab-learn" data-panel="learn">
+      <div class="grid">
+        <article class="card">
+          <h2>Коротко о правиле</h2>
+          <p class="muted">
+            После <b>шипящих</b> (ж, ш, ч, щ) в словах могут писаться <b>О</b>, <b>Е</b> или <b>Ё</b>.
+            Главное — понять, <b>где</b> эта гласная стоит и <b>есть ли ударение</b>.
+          </p>
+
+          <div class="pill-row" role="list">
+            <span class="pill" role="listitem">ж</span>
+            <span class="pill" role="listitem">ш</span>
+            <span class="pill" role="listitem">ч</span>
+            <span class="pill" role="listitem">щ</span>
+          </div>
+
+          <div class="callout">
+            <b>База:</b> в суффиксах и окончаниях обычно смотрим на <b>ударение</b>, а в корне — на <b>родственные слова</b>.
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Как думать (по шагам)</h2>
+
+          <ol class="steps">
+            <li>
+              <b>Определи место гласной:</b> <span class="muted">корень</span> или <span class="muted">суффикс/окончание</span>.
+            </li>
+            <li>
+              <b>Если корень:</b> ищи <b>чередование</b> (е ↔️ ё) в родственных словах.
+            </li>
+            <li>
+              <b>Если суффикс/окончание:</b> смотри <b>ударение</b> и <b>часть речи</b> (иногда важно, глагол это или нет).
+            </li>
+          </ol>
+
+          <div class="hint">
+            Не надо зубрить всё подряд — просто иди по алгоритму во вкладке <b>Алгоритм</b>.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Алгоритм -->
+    <section class="panel" id="tab-algo" data-panel="algo">
+      <article class="card">
+        <div class="row-between">
+          <h2>Алгоритм выбора: О / Е / Ё</h2>
+          <button class="btn ghost" type="button" id="btn-reset-tree">Свернуть всё</button>
+        </div>
+        <p class="muted">
+          Кликаешь по пунктам — раскрывается нужная ветка. Это не тест, просто удобная “схема”.
+        </p>
+
+        <div class="tree" id="algoTree">
+          <details class="node">
+            <summary>
+              <span class="q">1) Где пишется гласная?</span>
+              <span class="tag">выбери</span>
+            </summary>
+
+            <div class="branch">
+              <details class="node">
+                <summary>
+                  <span class="q">В <b>корне</b></span>
+                  <span class="tag">ветка А</span>
+                </summary>
+
+                <div class="branch">
+                  <details class="node">
+                    <summary>
+                      <span class="q">2) Есть чередование <b>е ↔️ ё</b> в родственных словах?</span>
+                      <span class="tag">проверь</span>
+                    </summary>
+
+                    <div class="branch">
+                      <div class="leaf ok">
+                        <div class="leaf-title">✅ Да → пишем <b>Ё</b></div>
+                        <div class="muted">
+
+
+
+: <b>чёрный</b> — <b>чернеть</b>, <b>щёлк</b> — <b>щелчок</b> (чередование видно).
+                        </div>
+                      </div>
+
+                      <div class="leaf info">
+                        <div class="leaf-title">ℹ️ Нет → чаще пишем <b>О</b> (в корне)</div>
+                        <div class="muted">
+                          Пример: <b>шорох</b>, <b>шорохи</b>, <b>бесшовный</b>.
+                        </div>
+                      </div>
+                    </div>
+                  </details>
+                </div>
+              </details>
+
+              <details class="node">
+                <summary>
+                  <span class="q">В <b>суффиксе</b> или <b>окончании</b></span>
+                  <span class="tag">ветка Б</span>
+                </summary>
+
+                <div class="branch">
+                  <details class="node">
+                    <summary>
+                      <span class="q">2) Это <b>глагол</b> или слово образовано от глагола?</span>
+                      <span class="tag">важно</span>
+                    </summary>
+
+                    <div class="branch">
+                      <div class="leaf ok">
+                        <div class="leaf-title">✅ Да → пишем <b>Ё</b></div>
+                        <div class="muted">
+                          Примеры: <b>бережёт</b>, <b>затушёвывать</b>, <b>тушёный</b>, <b>сгущёнка</b>.
+                        </div>
+                      </div>
+
+                      <details class="node">
+                        <summary>
+                          <span class="q">❌ Нет → тогда решает <b>ударение</b></span>
+                          <span class="tag">ударение</span>
+                        </summary>
+
+                        <div class="branch">
+                          <div class="leaf info">
+                            <div class="leaf-title">🎯 Под ударением → пишем <b>О</b></div>
+                            <div class="muted">
+                              Примеры: <b>чертёжом</b>, <b>большой</b>, <b>холщовый</b>.
+                            </div>
+                          </div>
+
+                          <div class="leaf warn">
+                            <div class="leaf-title">🌙 Без ударения → пишем <b>Е</b></div>
+                            <div class="muted">
+                              Примеры: <b>кашей</b>, <b>большего</b>, <b>комочек</b>, <b>реченька</b>.
+                            </div>
+                          </div>
+                        </div>
+                      </details>
+                    </div>
+                  </details>
+                </div>
+              </details>
+            </div>
+          </details>
+        </div>
+
+        <div class="note">
+          <b>Нормальная стратегия:</b> если сомневаешься — сначала выясни, <b>корень</b> это или <b>суффикс/окончание</b>.
+          80% ошибок — из-за того, что люди путают часть слова.
+        </div>
+      </article>
+    </section>
+
+    <!-- Примеры -->
+    <section class="panel" id="tab-examples" data-panel="examples">
+      <div class="grid">
+        <article class="card">
+          <h2>Примеры: корень</h2>
+          <ul class="list">
+            <li><b>чёрный</b> — чернеть (чередование → <b>Ё</b>)</li>
+            <li><b>щёлк</b> — щелчок (чередование → <b>Ё</b>)</li>
+            <li><b>шорох</b>, шорохи (нет чередования → чаще <b>О</b>)</li>
+            <li><b>шов</b>, бесшовный (устойчиво <b>О</b>)</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Примеры: суффиксы и окончания</h2>
+          <ul class="list">
+            <li><b>бережёт</b> (глагол → <b>Ё</b>)</li>
+            <li><b>тушёный</b> (от глагола → <b>Ё</b>)</li>
+            <li><b>чертёжом</b> (под ударением → <b>О</b>)</li>
+            <li><b>большего</b> (без ударения → <b>Е</b>)</li>
+          </ul>
+        </article>
+      </div>
+
+      <article class="card">
+        <h2>Мини-шпаргалка</h2>
+        <div class="cheat">
+          <div class="cheat-item">
+            <div class="big">Корень</div>
+
+
+<div class="muted">Ищем чередование</div>
+            <div class="kbd">есть е↔ё → Ё</div>
+            <div class="kbd">нет → часто О</div>
+          </div>
+
+          <div class="cheat-item">
+            <div class="big">Суффикс/окончание</div>
+            <div class="muted">Смотрим глагол + ударение</div>
+            <div class="kbd">глагол/от глагола → Ё</div>
+            <div class="kbd">не глагол: ударение О / без Е</div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Запомнить -->
+    <section class="panel" id="tab-memo" data-panel="memo">
+      <article class="card">
+        <h2>Запомнить (кратко)</h2>
+
+        <div class="memo-grid">
+          <div class="memo-card">
+            <div class="memo-title">Ё (часто)</div>
+            <ul class="list">
+              <li>Если в корне видно чередование: <b>чёрный — чернеть</b></li>
+              <li>Глаголы и отглагольные: <b>бережёт</b>, <b>тушёный</b></li>
+            </ul>
+          </div>
+
+          <div class="memo-card">
+            <div class="memo-title">О</div>
+            <ul class="list">
+              <li>В суффиксе/окончании <b>под ударением</b>: <b>чертёжом</b>, <b>большой</b></li>
+              <li>В корне часто, если нет чередования: <b>шорох</b></li>
+            </ul>
+          </div>
+
+          <div class="memo-card">
+            <div class="memo-title">Е</div>
+            <ul class="list">
+              <li>В суффиксе/окончании <b>без ударения</b>: <b>кашей</b>, <b>большего</b></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-note">
+          Если хочешь — могу под твою школьную программу подогнать формулировки “как в учебнике” и добавить ещё 10–20 типовых слов.
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="muted">работа Лупсякова Егора РП-11</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
